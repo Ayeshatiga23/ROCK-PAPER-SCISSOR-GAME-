@@ -1,0 +1,56 @@
+body {
+    background-color: rgb(205, 167, 241);
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#content {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #4a154b;
+    margin-bottom: 1.5rem;
+}
+
+.game button {
+    background-color: #f3e8ff;
+    border: 2px solid #d8b4fe;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin: 0.5rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+
+.game button:hover {
+    background-color: #d8b4fe;
+    transform: scale(1.05);
+}
+
+
+#scissors {
+    border-radius: 1rem;
+}
+
+
+.results, .scoreboard {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+#user-score, #bot-score, #bot-choice, #round-result {
+    font-weight: bold;
+    color: #6b21a8;
+}

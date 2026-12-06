@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROCK PAPER SCISSOR</title>
+    <link rel="stylesheet" href="RPS.css">
+</head>
+<body>
+    <main id="content">
+        <h1>ROCK PAPER SCISSOR</h1>
+        <div class="game">
+          <h2>PLAYER</h2>
+          <h2>ROCK: </h2>
+          <button id="rock"><img src="https://tse1.mm.bing.net/th/id/OIP.4lenxchgG9lIn1mV3r0gHgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" height="50px"></button>
+          <h2>PAPER:</h2>
+          <button id="paper"><img src="https://tse2.mm.bing.net/th/id/OIP.qZF2XsDHn40KxCej4fLZJwHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" height="50px"></button>
+          <h2>SCISSOR:</h2>
+          <button id="scissor"><img src="https://tse1.mm.bing.net/th/id/OIP.MV5Ht9C8po85p93Boo9UXwHaLd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" height="50px"></button>
+        </div>
+       <div class="results">
+            <h2>BOT'S CHOICE: <span id="bot-choice">None</span></h2>
+            <h2>ROUND RESULT: <span id="round-result">Let's play!</span></h2>
+        </div>
+
+        <div class="scoreboard">
+            <h2>user's score: <span id="user-score">0</span></h2>
+            <h2>bot's score: <span id="bot-score">0</span></h2>
+        </div>
+
+        <button id="reset-btn">Reset Game</button>
+    </main>
+    
+    <script src="RPS.js"></script>
+</body>
+</html>
